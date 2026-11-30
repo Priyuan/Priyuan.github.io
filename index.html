@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Priyanshi Kumari</title>
-<meta name="description" content="Priyanshi Kumari: final-year B.Tech student at KIIT working on interpretable machine learning, computer vision and reinforcement learning.">
+<meta name="description" content="Priyanshi Kumari: final-year B.Tech student at KIIT working on interpretable machine learning, computer vision, reinforcement learning and research collaborations.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -67,13 +67,24 @@ h3.post{font-size:1.15rem;font-weight:500;margin:0 0 2px;line-height:1.4}
 .btn{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:3px;padding:4px 14px;font-weight:500;font-size:.9rem}
 .btn:hover{background:var(--accent);color:#fff;text-decoration:none}
 footer{max-width:800px;margin:0 auto;padding:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
-@media(max-width:640px){.profile{float:none;margin:0 auto 20px}h1{font-size:2.1rem}.news{grid-template-columns:1fr;gap:0}.news dd{margin-bottom:12px}.exp{grid-template-columns:1fr;gap:0}.exp dd{margin-bottom:14px}.ach li{grid-template-columns:1fr}.pubs>li{grid-template-columns:1fr}}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.gallery a{display:block}.gallery a[hidden]{display:none}
+.gallery img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--line);border-radius:4px}
+ .gallery figure{margin:0}.gallery figcaption{font-size:.88rem;color:var(--muted);padding:6px 2px}
+ .lor-grid,.book-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+ .lor-card,.book-card{border:1px solid var(--line);border-radius:6px;padding:14px;background:#fff}
+ .lor-card h3,.book-card h3{font-size:1.02rem;font-weight:500;line-height:1.4;margin:0 0 6px}
+ .lor-card p,.book-card p{font-size:.92rem;color:#333;margin:0 0 8px}
+ .lor-card img{width:100%;height:300px;object-fit:contain;object-position:top;background:#fafafa;border:1px solid var(--line);border-radius:4px;margin:8px 0}
+ .book-card .topic{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:5px}
+ .notice{font-size:.9rem;color:var(--muted);background:var(--soft);padding:10px 14px;border-left:3px solid var(--accent)}
+@media(max-width:640px){.bar{height:auto;min-height:62px;align-items:flex-start;flex-direction:column;padding-top:12px;padding-bottom:10px}nav a{padding:6px 9px}.profile{float:none;margin:0 auto 20px}h1{font-size:2.1rem}.news{grid-template-columns:1fr;gap:0}.news dd{margin-bottom:12px}.exp{grid-template-columns:1fr;gap:0}.exp dd{margin-bottom:14px}.ach li{grid-template-columns:1fr}.pubs>li{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header><div class="bar">
  <a class="brand" href="#about"><b>Priyanshi</b> Kumari</a>
- <nav aria-label="Pages"><a href="#about" data-v="about">about</a><a href="#publications" data-v="publications">publications</a><a href="#achievements" data-v="achievements">achievements</a><a href="#projects" data-v="projects">projects</a><a href="#cv" data-v="cv">cv</a></nav>
+ <nav aria-label="Pages"><a href="#about" data-v="about">about</a><a href="#publications" data-v="publications">publications</a><a href="#achievements" data-v="achievements">achievements</a><a href="#projects" data-v="projects">projects</a><a href="#reading" data-v="reading">books</a><a href="#cv" data-v="cv">cv</a></nav>
 </div></header>
 
 <main>
@@ -100,22 +111,46 @@ footer{max-width:800px;margin:0 auto;padding:20px;border-top:1px solid var(--lin
   <div class="social"><a href="mailto:priyanshi140011@gmail.com">Email</a><a href="https://github.com/Priyuan">GitHub</a><a href="https://www.linkedin.com/in/priyanshi-kumari-ab22242b3/">LinkedIn</a><a href="https://scholar.google.com/citations?user=3JLa34oAAAAJ&amp;hl=en">Google Scholar</a><a href="https://medium.com/@2305797/self-playing-agents-how-ai-learns-by-practicing-against-itself-79ac9955c31b">Medium</a></div>
  </div>
 
+ <h2>education</h2>
+ <dl class="exp">
+  <dt>KIIT, Bhubaneswar<span>2023 – 2027</span></dt><dd>B.Tech in Computer Science and Engineering, with a minor in Quantum Computing.<br>Courses: Operating Systems; Probability and Statistics; Quantum Computing; Transforms and Numerical Analysis; VLSI Design and Architecture; Large Language Models.</dd>
+ </dl>
+
  <h2>research experience</h2>
  <dl class="exp">
-  <dt>Robert Gordon University<span>with Dr Shahana Bano</span></dt><dd>Causal inference with vision models for Wire Arc Additive Manufacturing; reinforcement learning for greenhouse climate control.</dd>
-  <dt>University of Greenwich<span>with Dr Razia Sulthana Abdul Kareem</span></dt><dd>Lightweight medical imaging, vertical farming, and quantum-inspired models for lung nodule analysis.</dd>
+  <dt>Robert Gordon University<span>Research Intern, with Dr Shahana Bano</span><span>Oct 2025 – present</span></dt><dd>Causal inference with vision models for Wire Arc Additive Manufacturing bead formation; physics-based optimisation for EDM; reinforcement learning for greenhouse climate control.</dd>
+  <dt>University of Greenwich<span>Research Intern, with Dr Razia Sulthana Abdul Kareem</span><span>Sep 2025 – present</span></dt><dd>Lightweight medical imaging, AI-enabled vertical farming, quantum algorithms for satellite imagery, and quantum-inspired models for lung nodule analysis.</dd>
   <dt>IIT Kharagpur<span>with Dr Ritesh Sarkhel</span></dt><dd>Self-playing agents that learn by practicing against themselves.</dd>
-  <dt>University of Cambridge<span>Research Intern</span></dt><dd>Representation learning for early cancer prediction in women.</dd>
+  <dt>University of Cambridge<span>Research Intern</span><span>Apr 2026 – Sep 2026</span></dt><dd>Representation learning for early cancer prediction in women.</dd>
   <dt>University of Kent<span>with Dr Zhongtian Sun</span></dt><dd>Physics-informed graph neural networks for stable student stress forecasting.</dd>
-  <dt>NIT Jamshedpur<span>with Dr Diwakar Tripathi</span></dt><dd>Machine learning for breast cancer and PCOS detection.</dd>
-  <dt>University of Kentucky<span>with Dr Christopher Crawford</span></dt><dd>Signal-processing filters for the Red Pitaya FPGA.</dd>
-  <dt>QRACE<span>Quantum Research Intern</span></dt><dd>Proposed a quantum algorithm for NP-hard combinatorial problems.</dd>
-  <dt>Thirsty Swan AI Labs<span>Research Intern, with Dr Prudviraj</span></dt><dd>Vision-language models with knowledge-graph tracking.</dd>
+  <dt>NIT Jamshedpur<span>Research Intern, with Dr Diwakar Tripathi</span><span>Dec 2024 – May 2025</span></dt><dd>Machine learning for breast cancer and PCOS detection.</dd>
+  <dt>University of Kentucky<span>Research Intern, with Dr Christopher Crawford</span><span>Jun 2024 – Apr 2025</span></dt><dd>Signal-processing filters for the Red Pitaya FPGA: a trapezoidal filter built from convolutions of existing filters, implemented in Verilog and NumPy.</dd>
+  <dt>QRACE<span>Quantum Research Intern</span><span>Jun 2026 – Aug 2026</span></dt><dd>Quantum Research and Centre of Excellence. Proposed a quantum algorithm for NP-hard combinatorial problems.</dd>
+  <dt>Thirsty Swan AI Labs<span>Research Intern, with Dr Prudviraj</span><span>Jun 2025 – Oct 2025 · Hyderabad</span></dt><dd>Vision-language models with knowledge-graph tracking.</dd>
+ </dl>
+
+ <h2>service, programs and volunteering</h2>
+ <dl class="exp">
+  <dt>ICLR<span>Feb 2026 – present</span></dt><dd>Reviewer.</dd>
+  <dt>Women in Research (WIRe)<span>May 2025 – present</span></dt><dd>Scholar · Science and technology.</dd>
+  <dt>Stanford Code in Place<span>May 2025 – present</span></dt><dd>Student · Science and technology.</dd>
+  <dt>SheCodes<span>Mar 2024 – present</span></dt><dd>Scholar, with free access to the SheCodes coding programme.</dd>
+  <dt>Amazon WoW</dt><dd>Scholar in Amazon’s programme for women engineers.</dd>
+  <dt>TalentSprint</dt><dd>Scholar.</dd>
+  <dt>STEM Like a Girl</dt><dd>Volunteer · Education.</dd>
+ </dl>
+
+ <h2>languages</h2>
+ <dl class="exp">
+  <dt>Hindi</dt><dd>Native or bilingual proficiency.</dd>
+  <dt>English</dt><dd>Full professional proficiency.</dd>
+  <dt>German</dt><dd>Elementary proficiency.</dd>
  </dl>
 
  <h2><a href="#achievements">achievements</a></h2>
  <ul class="ach">
-  <li><span class="badge ach-b">Scholarship</span><div><h3>Tata Steel Millennium Scholarship</h3></div></li>
+  <li><span class="badge ach-b">Scholarship</span><div><h3>Tata Steel Millennium Scholarship 2024</h3><p>Selected by Tata Steel for exemplary academic performance.</p></div></li>
+  <li><span class="badge ach-b">Award</span><div><h3>Prabhat Khabar Pratibha Samman</h3><p>For exemplary performance in Class 10 and Class 12.</p></div></li>
   <li><span class="badge ach-b">Award</span><div><h3>Best Paper in Session, IMSA 2026</h3><p>IEEE International Conference on Intelligent Methods, Systems and Applications, Giza, Egypt.</p></div></li>
   <li><span class="badge ach-b">Hackathon</span><div><h3>Semifinalist, EY Techathon 6.0</h3><p>Top 61 teams, with Pharm-Graph-AI.</p></div></li>
  </ul>
@@ -146,14 +181,57 @@ footer{max-width:800px;margin:0 auto;padding:20px;border-top:1px solid var(--lin
  </div>
  <h2>under review</h2>
  <ul class="pubs" id="rev-list"></ul>
+ <h2>other manuscripts</h2>
+ <ul class="pubs" id="ms-list"></ul>
 </div>
 
 <div class="view" id="v-achievements" data-title="achievements">
  <h1>achievements</h1>
  <ul class="ach" style="margin-top:24px">
-  <li><span class="badge ach-b">Scholarship</span><div><h3>Tata Steel Millennium Scholarship</h3></div></li>
-  <li><span class="badge ach-b">Award</span><div><h3>Best Paper in Session, IMSA 2026</h3><p>Awarded at the IEEE International Conference on Intelligent Methods, Systems and Applications (IMSA 2026), Giza, Egypt, for “A Lightweight CNN for Pleural Effusion Localisation and Multi-Class Chest X-Ray Classification in Resource-Constrained Settings”.</p></div></li>
+  <li><span class="badge ach-b">Scholarship</span><div><h3>Tata Steel Millennium Scholarship 2024</h3><p>Selected by Tata Steel for exemplary academic performance.</p></div></li>
+  <li><span class="badge ach-b">Award</span><div><h3>Prabhat Khabar Pratibha Samman</h3><p>Awarded by Prabhat Khabar for exemplary performance in Class 10 and Class 12.</p></div></li>
+  <li><span class="badge ach-b">Award</span><div><h3>Best Paper in Session, IMSA 2026</h3><p>Awarded at the IEEE International Conference on Intelligent Methods, Systems and Applications (IMSA 2026), Giza, Egypt, for “A Lightweight CNN for Pleural Effusion Localisation and Multi-Class Chest X-Ray Classification in Resource-Constrained Settings”.</p><div class="links"><a href="https://imsa.msa.edu.eg/programme.html">Programme</a><a href="https://ieeexplore.ieee.org/abstract/document/11700259">Paper</a></div></div></li>
   <li><span class="badge ach-b">Hackathon</span><div><h3>Semifinalist, EY Techathon 6.0</h3><p>Reached the top 61 teams with <a href="https://github.com/Priyuan/pharmGraph">Pharm-Graph-AI</a>, an agentic AI platform for drug repurposing research.</p></div></li>
+  <li><span class="badge ach-b">Hackathon</span><div><h3>Providence LEAP Ideathon</h3><p>Reached the semi-finals. Providence India, Dec 2024.</p></div></li>
+ </ul>
+ <h2>IMSA 2026 conference gallery</h2>
+ <div class="gallery" id="imsa-gallery">
+  <figure><a href="imsa1.jpg" target="_blank" rel="noopener"><img src="imsa1.jpg" alt="IMSA 2026 conference presentation slide"></a><figcaption>IMSA 2026 — research presentation with the University of Greenwich collaboration</figcaption></figure>
+  <figure><a href="1791702920680.jpg" target="_blank" rel="noopener"><img src="1791702920680.jpg" alt="IMSA 2026 Best Paper in Session certificate"></a><figcaption>Best Paper in Session — IMSA 2026</figcaption></figure>
+ </div>
+
+ <h2>letters of recommendation</h2>
+ <p>Selected recommendation letters and institutional recognition are presented below. Use the document links to view the original letters.</p>
+ <div class="lor-grid">
+  <article class="lor-card">
+   <h3>Dr Razia Sulthana Abdul Kareem</h3>
+   <p>University of Greenwich, United Kingdom</p>
+   <p>Letter of recommendation from the research collaboration with Dr Razia Sulthana Abdul Kareem.</p>
+   <div class="links"><a href="https://drive.google.com/file/d/14N9fGPbmfzwsu8Zo_6cqW9zXJfGBpWCJ/view" target="_blank" rel="noopener">View Greenwich letter</a><a href="https://cse.kiit.ac.in/student-achievement/research-internship-at-the-university-of-greenwich/" target="_blank" rel="noopener">KIIT feature</a></div>
+  </article>
+  <article class="lor-card">
+   <h3>Dr Shahana Bano</h3>
+   <p>Robert Gordon University, Aberdeen</p>
+   <img src="1778933344987.jpg" alt="Letter of recommendation from Dr Shahana Bano, Robert Gordon University">
+   <div class="links"><a href="1778933344987.jpg" target="_blank" rel="noopener">View letter image</a></div>
+  </article>
+  <article class="lor-card">
+   <h3>Dr Jeripothula Prudviraj</h3>
+   <p>Thirsty Swan AI Labs</p>
+   <img src="1759907727094.jpg" alt="Internship recommendation letter from Dr Jeripothula Prudviraj, Thirsty Swan AI Labs">
+   <div class="links"><a href="1759907727094.jpg" target="_blank" rel="noopener">View letter image</a></div>
+  </article>
+ </div>
+ <h2>licenses and certifications</h2>
+ <ul class="ach">
+  <li><span class="badge ach-b">Certificate</span><div><h3>Quantum Summer Internship Program 2026 (Project: Margajñā)</h3><p>Quantum Research and Center of Excellence (QRACE), National Institute of Technology Delhi · Certificate for outstanding performance.</p><div class="links"><a href="1791713894470.jpg" target="_blank" rel="noopener">View certificate</a></div><img src="1791713894470.jpg" alt="QRACE Quantum Summer Internship 2026 certificate" style="display:block;width:100%;max-width:520px;height:auto;margin-top:10px;border:1px solid var(--line);border-radius:4px"></div></li>
+  <li><span class="badge ach-b">Certificate</span><div><h3>Health Systems Development: Introduction to Health Systems</h3><p>Imperial College London · Apr 2026 · Credential ID Z70I3496BGC7</p></div></li>
+  <li><span class="badge ach-b">Certificate</span><div><h3>GIAC Python Coder (GPYC)</h3><p>Global Information Assurance Certification (GIAC)</p></div></li>
+  <li><span class="badge ach-b">Certificate</span><div><h3>Convolve 3.0: A Pan-IIT AI/ML Hackathon</h3><p>Certificate of participation · Unstop · Feb 2025 · Credential ID 4994f7c6-7991-4640-ba98-4a1cd901ebd2</p></div></li>
+  <li><span class="badge ach-b">Certificate</span><div><h3>Flipkart Runway: Season 5</h3><p>Certificate of participation in the online assessment · Unstop · Mar 2025 · Credential ID 9e7ebc3b-8742-4914-88ba-67a2499b0f28</p></div></li>
+  <li><span class="badge ach-b">Certificate</span><div><h3>Research Paper Presentation</h3><p>Atlantis University · Apr 2024</p></div></li>
+  <li><span class="badge ach-b">Certificate</span><div><h3>Myntra HackerRamp WeForShe 2024</h3><p>Myntra · Project: <a href="https://github.com/Priyuan/myntra-project24">AI-driven fashion trend prediction and virtual try-on</a></p></div></li>
+  <li><span class="badge ach-b">Certificate</span><div><h3>EY Techathon</h3><p>EY · Project: <a href="https://github.com/Priyuan/pharmGraph">Pharm-Graph-AI</a></p></div></li>
  </ul>
 </div>
 
@@ -163,7 +241,33 @@ footer{max-width:800px;margin:0 auto;padding:20px;border-top:1px solid var(--lin
  <div class="proj"><h3 class="post"><a href="https://github.com/Priyuan/myntra-project24">AI-driven fashion trend prediction and virtual try-on</a></h3><p>Forecasts upcoming styles from social media, retail and web data, and lets shoppers try outfits with AR/VR. Built for Myntra HackerRamp WeForShe.</p></div>
  <div class="proj"><h3 class="post"><a href="https://github.com/Priyuan/open_source">sentinel2-processor</a></h3><p>An open-source Python package and desktop GUI for turning Sentinel-2 products into composites and spectral indices, with a fusion model for land-suitability scoring.</p></div>
  <div class="proj"><h3 class="post"><a href="https://github.com/Priyuan/Student-Attendance">Student Attendance</a></h3><p>A face-detection website that records student attendance.</p></div>
+ <div class="proj"><h3 class="post">Sentiment analysis with large language models (Hugging Face API)</h3><p>Classifies text as positive, negative or neutral using pretrained Hugging Face models, built on the transformers library and the Hugging Face Inference API, with support for running models locally.</p></div>
  <p>More on <a href="https://github.com/Priyuan">GitHub</a>.</p>
+</div>
+
+<div class="view" id="v-reading" data-title="books">
+ <h1>bookshelf</h1>
+ <p class="notice">A curated reading shelf aligned with my interests in machine learning, computer vision, reinforcement learning, causal inference and scientific thinking. Keep titles here that you have genuinely read; move the rest to a “to read” list as you work through them.</p>
+ <h2>machine learning and deep learning</h2>
+ <div class="book-grid">
+  <article class="book-card"><div class="topic">Machine learning foundations</div><h3>Pattern Recognition and Machine Learning</h3><p>Christopher M. Bishop</p><p>A rigorous foundation in probabilistic modelling, Bayesian methods and statistical pattern recognition.</p></article>
+  <article class="book-card"><div class="topic">Deep learning</div><h3>Deep Learning</h3><p>Ian Goodfellow, Yoshua Bengio and Aaron Courville</p><p>Core reference for neural networks, representation learning, optimisation and modern deep learning concepts.</p></article>
+  <article class="book-card"><div class="topic">Practical ML</div><h3>Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow</h3><p>Aurélien Géron</p><p>Practical coverage of end-to-end machine learning workflows, model evaluation and neural networks.</p></article>
+  <article class="book-card"><div class="topic">ML systems</div><h3>Designing Machine Learning Systems</h3><p>Chip Huyen</p><p>Useful perspective on data pipelines, deployment, monitoring, reliability and production ML.</p></article>
+ </div>
+ <h2>reinforcement learning, causality and intelligent systems</h2>
+ <div class="book-grid">
+  <article class="book-card"><div class="topic">Reinforcement learning</div><h3>Reinforcement Learning: An Introduction</h3><p>Richard S. Sutton and Andrew G. Barto</p><p>Foundational text on Markov decision processes, value functions, policy gradients and learning through interaction.</p></article>
+  <article class="book-card"><div class="topic">Causal inference</div><h3>Causal Inference: The Mixtape</h3><p>Scott Cunningham</p><p>An accessible and applied introduction to causal reasoning, research design and treatment-effect estimation.</p></article>
+  <article class="book-card"><div class="topic">Probabilistic reasoning</div><h3>Bayesian Reasoning and Machine Learning</h3><p>David Barber</p><p>Connects probabilistic graphical models, inference and learning algorithms.</p></article>
+  <article class="book-card"><div class="topic">Algorithms and computation</div><h3>Introduction to Algorithms</h3><p>Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Clifford Stein</p><p>A comprehensive reference for algorithm design, data structures and computational complexity.</p></article>
+ </div>
+ <h2>scientific thinking and research</h2>
+ <div class="book-grid">
+  <article class="book-card"><div class="topic">Scientific reasoning</div><h3>The Art of Statistics</h3><p>David Spiegelhalter</p><p>Builds statistical intuition for interpreting evidence, uncertainty and data-driven claims.</p></article>
+  <article class="book-card"><div class="topic">Critical thinking</div><h3>How to Read a Paper</h3><p>Trisha Greenhalgh</p><p>A practical guide to critically evaluating research papers, methods, evidence and limitations.</p></article>
+  <article class="book-card"><div class="topic">Research practice</div><h3>The Craft of Research</h3><p>Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams, Joseph Bizup and William T. FitzGerald</p><p>Helpful for developing research questions, building arguments and communicating scholarly work.</p></article>
+ </div>
 </div>
 
 <div class="view" id="v-cv" data-title="cv">
@@ -230,22 +334,30 @@ footer{max-width:800px;margin:0 auto;padding:20px;border-top:1px solid var(--lin
   {v:'Under review',t:'An Open-Source Interactive Processor and Dual-Branch Fusion Model for Sentinel-2 Land-Suitability Mapping',a:[ME,'Razia Sulthana Abdul Kareem'],ve:'Under review at ACIIDS',code:'https://github.com/Priyuan/open_source',sel:1,
    abs:'Operational use of Sentinel-2 imagery for land-suitability assessment is obstructed by the lack of light-weight, analyst-facing tools and by the difficulty of combining pixel-level texture with per-patch radiometric statistics into one calibrated score. We present sentinel2-processor, a pip-installable Python package and desktop GUI that loads a Level-1C SAFE product and renders True-Color, False-Color, NDVI and NDWI views, and a dual-branch fusion model that couples a convolutional image branch with a tabular branch of spectral-index statistics. Applied to a 10,980 × 10,980-pixel tile over coastal Odisha, the fused model tracks the heuristic suitability label with Pearson r = 0.997. 86.8% of patches were flagged as heavily clouded, and no patch reached the Suitable class, showing that pre-monsoon cloud contamination dominates the score.'}
  ];
+ var mss=[
+  {v:'Manuscript',t:'Physics-Aware Port-Hamiltonian Graph Neural Controlled Differential Equations for Stable Student Stress Forecasting',a:[],ve:'',
+   abs:'Smartphone sensing enables ecological monitoring of student stress, but cross-user generalisation and long-horizon forecasting remain very challenging. We propose a physics-aware Port-Hamiltonian Graph Neural Controlled Differential Equation (PH-GNCDE), which enforces energy-conserving exchanges and dissipation, yielding bounded trajectories during extended rollouts.'}
+ ];
  function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML}
  function item(p,i,pre){
   var id=pre+i,au=p.a.map(function(n){return n===ME?'<b>'+esc(n)+'</b>':esc(n)}).join(', ');
-  var cls=p.v==='Under review'?' rev':(p.v==='arXiv'||p.v==='Preprint'?' pre':'');
+  var cls=p.v==='Under review'||p.v==='Manuscript'?' rev':(p.v==='arXiv'||p.v==='Preprint'?' pre':'');
   var li=document.createElement('li');
-  li.innerHTML='<span class="badge'+cls+'">'+esc(p.v)+'</span><div><h3 class="post">'+esc(p.t)+'</h3><div class="au">'+au+'</div><div class="ve">'+esc(p.ve)+'</div>'+(p.aw?'<div class="aw">'+esc(p.aw)+'</div>':'')+'<div class="links">'+(p.abs?'<button type="button" aria-expanded="false" aria-controls="'+id+'">Abs</button>':'')+(p.paper?'<a href="'+p.paper+'">Paper</a>':'')+(p.doi?'<a href="'+p.doi+'">DOI</a>':'')+(p.code?'<a href="'+p.code+'">Code</a>':'')+'</div>'+(p.abs?'<div class="abs" id="'+id+'">'+esc(p.abs)+'</div>':'')+'</div>';
+  li.innerHTML='<span class="badge'+cls+'">'+esc(p.v)+'</span><div><h3 class="post">'+esc(p.t)+'</h3>'+(au?'<div class="au">'+au+'</div>':'')+(p.ve?'<div class="ve">'+esc(p.ve)+'</div>':'')+(p.aw?'<div class="aw">'+esc(p.aw)+'</div>':'')+'<div class="links">'+(p.abs?'<button type="button" aria-expanded="false" aria-controls="'+id+'">Abs</button>':'')+(p.paper?'<a href="'+p.paper+'">Paper</a>':'')+(p.doi?'<a href="'+p.doi+'">DOI</a>':'')+(p.code?'<a href="'+p.code+'">Code</a>':'')+'</div>'+(p.abs?'<div class="abs" id="'+id+'">'+esc(p.abs)+'</div>':'')+'</div>';
   var b=li.querySelector('button'),box=li.querySelector('.abs');
   if(b&&box)b.addEventListener('click',function(){var o=box.classList.toggle('open');b.classList.toggle('on',o);b.setAttribute('aria-expanded',o)});
   return li;
  }
+ mss.forEach(function(p,i){document.getElementById('ms-list').appendChild(item(p,i,'m'))});
  var all=pubs.concat(pres).concat(revs);
  pubs.forEach(function(p,i){document.getElementById('pub-list').appendChild(item(p,i,'p'))});
  pres.forEach(function(p,i){document.getElementById('pre-list').appendChild(item(p,i,'x'))});
  document.getElementById('pre-wrap').style.display=pres.length?'block':'none';
  revs.forEach(function(p,i){document.getElementById('rev-list').appendChild(item(p,i,'r'))});
  all.filter(function(p){return p.sel}).slice(0,3).forEach(function(p,i){document.getElementById('selected').appendChild(item(p,i,'s'))});
+
+
+ /* Gallery and recommendation-letter assets are referenced directly in the page markup. */
 
  var views=[].slice.call(document.querySelectorAll('.view'));
  var order=views.map(function(v){return v.id.slice(2)});
