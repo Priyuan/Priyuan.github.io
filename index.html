@@ -30,7 +30,7 @@ h2{font-size:1.45rem;font-weight:500;margin:44px 0 16px;line-height:1.3}
 h2 a{color:var(--ink)}
 h3.post{font-size:1.15rem;font-weight:500;margin:0 0 2px;line-height:1.4}
 .profile{float:right;width:220px;margin:6px 0 16px 28px;text-align:center}
-.profile img{display:block;width:100%;height:auto;border-radius:50%;aspect-ratio:1/1;object-fit:cover;object-position:50% 20%;box-shadow:0 1px 4px rgba(0,0,0,.2);background:var(--soft)}
+.profile img{display:block;width:100%;height:auto;border-radius:50%;aspect-ratio:1/1;object-fit:cover;object-position:50% 18%;box-shadow:0 1px 4px rgba(0,0,0,.2);background:var(--soft)}
 .profile .cap{font-size:.85rem;color:var(--muted);margin-top:8px;line-height:1.4}
 .about p{margin:0 0 16px}
 .social{margin:8px 0 0;font-size:.95rem;display:flex;flex-wrap:wrap;gap:4px 16px;clear:both}
@@ -95,8 +95,8 @@ footer{max-width:800px;margin:0 auto;padding:20px;border-top:1px solid var(--lin
 <div class="view" id="v-about" data-title="about">
  <div class="about">
   <div class="profile">
-   <!-- Passport-size crop: object-position centers on the face; adjust 50% 15% if needed -->
-   <img alt="Portrait of Priyanshi Kumari" width="220" height="220" src="profile.jpg" style="object-position:50% 18%">
+   <!-- Save the uploaded photo as profile.jpg in the same folder as this HTML file -->
+   <img alt="Portrait of Priyanshi Kumari" width="220" height="220" src="profile.jpg">
    <div class="cap">KIIT, Bhubaneswar</div>
   </div>
   <h1><b>Priyanshi</b> Kumari</h1>
@@ -173,13 +173,16 @@ footer{max-width:800px;margin:0 auto;padding:20px;border-top:1px solid var(--lin
  <h2><a href="#publications">selected publications</a></h2>
  <ul class="pubs" id="selected"></ul>
 
+ <!-- Visitor counter -->
  <div class="flagcounter">
   <h2 style="margin-top:32px">visitors</h2>
-  <a href="https://flagcounter.me/details/kQx" target="_blank" rel="noopener">
-   <img src="https://flagcounter.me/kQx?cache=1" alt="Flag Counter" loading="lazy">
+  <!-- Embeddable free counter (works cross-domain) -->
+  <a href="https://www.freecounterstat.com" title="free counter">
+    <img src="https://counter.freecounterstat.com/counter.php?di=priyanshi" alt="Visitor Counter" style="border:0;max-width:100%;height:auto">
   </a>
   <p style="font-size:.85rem;color:var(--muted);margin-top:12px">
-   Live visitor stats by country since launch.
+    Total visitors so far. For country flags and detailed stats,
+    <a href="https://flagcounter.me/details/kQx" target="_blank" rel="noopener">view the full FlagCounter dashboard →</a>
   </p>
  </div>
 </div>
@@ -337,9 +340,6 @@ footer{max-width:800px;margin:0 auto;padding:20px;border-top:1px solid var(--lin
    doi:'https://doi.org/10.1109/ICRCICN68210.2025.11364802',
    abs:'Dynamic resource allocation is a decisive problem in cloud, edge and fog computing and the Internet of Things, where resources are heterogeneous, control is decentralised and load changes quickly. We propose a hybrid quantum–game-theoretic model that combines quantum optimisation with multi-agent game theory. A price-motivated quantum game-theoretic model governs the strategic interaction of rational agents while maintaining stability, autonomy and equilibrium. The allocation problem is formulated as a Quadratic Unconstrained Binary Optimisation (QUBO) problem and solved with the Quantum Approximate Optimization Algorithm (QAOA), followed by best-response refinement among agents. Simulations in cloud, fog and edge environments (10–50 agents, QAOA depth 1–3, implemented in Cirq) show gains over random-search and greedy baselines in utility, fairness and throughput.'}
  ];
- /* PREPRINTS: add entries here, one per preprint, copied from Google Scholar. Example:
-  {v:'arXiv',t:'Paper title',a:[ME,'Co-author'],ve:'arXiv preprint arXiv:XXXX.XXXXX, 2026',paper:'https://arxiv.org/abs/XXXX.XXXXX',abs:'Abstract text.'}
- The "preprints" heading stays hidden while this list is empty. */
  var pres=[];
  var revs=[
   {v:'Under review',t:'QFT-Net: A Quantum-Inspired, Fractal and Topological Deep Learning Framework for Pulmonary Nodule Characterization',a:[ME,'Razia Sulthana Abdul Kareem'],ve:'Under review at Quantum Machine Intelligence',code:CODE_FALLBACK,sel:1,
@@ -368,9 +368,6 @@ footer{max-width:800px;margin:0 auto;padding:20px;border-top:1px solid var(--lin
  document.getElementById('pre-wrap').style.display=pres.length?'block':'none';
  revs.forEach(function(p,i){document.getElementById('rev-list').appendChild(item(p,i,'r'))});
  all.filter(function(p){return p.sel}).slice(0,3).forEach(function(p,i){document.getElementById('selected').appendChild(item(p,i,'s'))});
-
-
- /* Gallery and recommendation-letter assets are referenced directly in the page markup. */
 
  var views=[].slice.call(document.querySelectorAll('.view'));
  var order=views.map(function(v){return v.id.slice(2)});
