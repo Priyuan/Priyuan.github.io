@@ -80,7 +80,7 @@ footer{max-width:800px;margin:0 auto;padding:20px;border-top:1px solid var(--lin
  .notice{font-size:.9rem;color:var(--muted);background:var(--soft);padding:10px 14px;border-left:3px solid var(--accent)}
 .flagcounter{margin-top:40px;padding:20px 0 8px;border-top:1px solid var(--line);text-align:center}
 .flagcounter a{display:inline-block}
-.flagcounter img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:4px;background:#fafafa}
+.flagcounter img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:4px;background:#fafafa;margin:0 auto}
 @media(max-width:640px){.bar{height:auto;min-height:62px;align-items:flex-start;flex-direction:column;padding-top:12px;padding-bottom:10px}nav a{padding:6px 9px}.profile{float:none;margin:0 auto 20px}h1{font-size:2.1rem}.news{grid-template-columns:1fr;gap:0}.news dd{margin-bottom:12px}.exp{grid-template-columns:1fr;gap:0}.exp dd{margin-bottom:14px}.ach li{grid-template-columns:1fr}.pubs>li{grid-template-columns:1fr}}
 </style>
 </head>
@@ -95,7 +95,7 @@ footer{max-width:800px;margin:0 auto;padding:20px;border-top:1px solid var(--lin
 <div class="view" id="v-about" data-title="about">
  <div class="about">
   <div class="profile">
-   <!-- Save the uploaded photo as profile.jpg in the same folder as this HTML file -->
+   <!-- Save your uploaded photo as profile.jpg in the same folder as this HTML file -->
    <img alt="Portrait of Priyanshi Kumari" width="220" height="220" src="profile.jpg">
    <div class="cap">KIIT, Bhubaneswar</div>
   </div>
@@ -173,16 +173,14 @@ footer{max-width:800px;margin:0 auto;padding:20px;border-top:1px solid var(--lin
  <h2><a href="#publications">selected publications</a></h2>
  <ul class="pubs" id="selected"></ul>
 
- <!-- Visitor counter -->
+ <!-- Flag Counter with Country Stats -->
  <div class="flagcounter">
-  <h2 style="margin-top:32px">visitors</h2>
-  <!-- Embeddable free counter (works cross-domain) -->
-  <a href="https://www.freecounterstat.com" title="free counter">
-    <img src="https://counter.freecounterstat.com/counter.php?di=priyanshi" alt="Visitor Counter" style="border:0;max-width:100%;height:auto">
+  <h2 style="margin-top:32px">visitors by country</h2>
+  <a href="https://flagcounter.me/details/kQx" target="_blank" rel="noopener">
+   <img src="https://flagcounter.me/kQx" alt="Flag Counter" loading="lazy">
   </a>
   <p style="font-size:.85rem;color:var(--muted);margin-top:12px">
-    Total visitors so far. For country flags and detailed stats,
-    <a href="https://flagcounter.me/details/kQx" target="_blank" rel="noopener">view the full FlagCounter dashboard →</a>
+    Live country-wise visitor statistics. <a href="https://flagcounter.me/details/kQx" target="_blank" rel="noopener">View full stats →</a>
   </p>
  </div>
 </div>
